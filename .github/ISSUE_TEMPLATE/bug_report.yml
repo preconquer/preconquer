@@ -1,0 +1,55 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in Preconquer
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: A clear and concise description of the issue.
+      placeholder: Describe what went wrong...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can we reproduce this?
+      placeholder: |
+        1. Open Preconquer
+        2. Go to ...
+        3. Click ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen instead?
+    validations:
+      required: false
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - macOS (Apple Silicon)
+        - Windows (64-bit)
+        - Linux (64-bit)
+        - iOS (Companion App)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Preconquer version
+      placeholder: e.g. 0.2.23 (if known)
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Screenshots or additional context
+      description: Drag and drop screenshots or paste relevant details here.
+    validations:
+      required: false
