@@ -10,7 +10,7 @@ Run a fleet of AI agents on one desk. Say once what done means — Preconquer gr
   <a href="https://goyodrive.com/product/preconquer/"><img src="https://img.shields.io/badge/Download-macOS_%C2%B7_Windows_%C2%B7_Linux-0F172A?style=flat-square&logo=google-chrome&logoColor=white" alt="Download Preconquer"></a>
   <a href="https://github.com/gogoymh/yuniverse"><img src="https://img.shields.io/badge/Yuniverse-ecosystem-A78BFA?style=flat-square" alt="Yuniverse"></a>
   <a href="https://github.com/gogoymh"><img src="https://img.shields.io/badge/Creator-gogoymh-181717?style=flat-square&logo=github" alt="Creator"></a>
-  <a href="https://goyodrive.com"><img src="https://img.shields.io/badge/GoyoDrive-goyodrive.com-334155?style=flat-square" alt="GoyoDrive"></a>
+  <a href="https://goyodrive.com"><img src="https://img.shields.io/badge/GoyoDrive-goyodrive.com-334155?style=flat-square&logo=google-chrome&logoColor=white" alt="GoyoDrive"></a>
 </p>
 
 </div>
